@@ -1,17 +1,13 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/MuffinTheDragon/daily-habit-tracker/main/src/app/favicon.ico" /></h1>
+# web/
 
-## Daily habit tracker
+The TraceBook PWA. What it is, how to run it and what is missing: see the
+[root README](../README.md).
 
-### Link: https://www.dailyhabits.dev/
+## Origin
 
-This is a simple, minimalistic app that lets you track your daily habits.
-
-Some included features:
-- Streaks based, track and beat your longest streaks
-- Fully useable offline
-- Freezes (similar to Duolingo's streak freezes)
-- Visual map for tracking consistency
-- Pause the app when you need a break or will be away
-
-
-Stack: React, Dexie cloud, Vercel
+This app began as a scaffold of
+[daily-habit-tracker](https://github.com/MuffinTheDragon/daily-habit-tracker) (React,
+Dexie, Vercel). TraceBook replaced the app shell with Next.js, and the reading domain
+(books, sessions, streaks, goals, stats, quotes), the bilingual copy, the Supabase sync
+and the coach are written here. What remains of that starting point is the general
+local-first, Dexie-backed shape.
