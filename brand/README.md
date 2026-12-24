@@ -23,7 +23,7 @@ it is the identity layer.
 
 ## Mark
 
-An open book with one accent dot: the habit, not the guilt.
+Bespoke construction, drawn for this project only: An open book whose spine is a rising streak: the record of a run.
 
 ## Rules
 

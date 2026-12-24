@@ -5,10 +5,10 @@
   </g>
   <g transform="translate(48 112) scale(1.05)">
     <g>
-      <path d="M64 40 C52 30 38 30 26 34 V96 C38 92 52 92 64 102 C76 92 90 92 102 96 V34 C90 30 76 30 64 40 Z"
-      fill="none" stroke="#f59e0b" stroke-width="10" stroke-linejoin="round"/>
-    <path d="M64 40 V102" stroke="#f59e0b" stroke-width="6" opacity="0.7"/>
-    <circle cx="88" cy="60" r="7" fill="#fcd34d"/>
+      <path d="M24 42 C38 32 52 32 64 42 C76 32 90 32 104 42 V98 C90 88 76 88 64 98 C52 88 38 88 24 98 Z" fill="none" stroke="#f59e0b" stroke-width="8" stroke-linejoin="round"/>
+    <rect x="52" y="66" width="7" height="16" rx="3" fill="#fcd34d"/>
+    <rect x="62" y="56" width="7" height="26" rx="3" fill="#fcd34d"/>
+    <rect x="72" y="44" width="7" height="38" rx="3" fill="#fcd34d"/>
       <animateTransform attributeName="transform" type="translate" values="0 8; 0 0; 0 0; 0 8" dur="4s" repeatCount="indefinite" keyTimes="0;0.15;0.85;1" calcMode="spline" keySplines="0.2 0.8 0.2 1;0 0 1 1;0.2 0.8 0.2 1"/>
     </g>
   </g>
