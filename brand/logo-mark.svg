@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="TraceBook">
+  <rect width="128" height="128" rx="26" fill="#0b0f14"/>
+  <path d="M64 40 C52 30 38 30 26 34 V96 C38 92 52 92 64 102 C76 92 90 92 102 96 V34 C90 30 76 30 64 40 Z"
+      fill="none" stroke="#f59e0b" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M64 40 V102" stroke="#f59e0b" stroke-width="6" opacity="0.7"/>
+    <circle cx="88" cy="60" r="7" fill="#fcd34d"/>
+</svg>
