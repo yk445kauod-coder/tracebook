@@ -1,7 +1,5 @@
 # TraceBook
 
-<p align="center"><img src="brand/banner.svg" alt="TraceBook - reading streaks that forgive" width="100%"></p>
-
 A reading-habit tracker you can install: log what you read, keep the streak alive, and
 have the evidence a year later. Offline-first PWA, Arabic and English, with an AI reading
 coach.
